@@ -1,0 +1,29 @@
+Create a complete production-ready AI Tools website called "AI Hub".
+
+Generate the project as separate files:
+- index.html
+- style.css
+- script.js
+
+Also create:
+- about.html
+- contact.html
+- tools.html
+- login.html
+- signup.html
+
+Features:
+- Modern premium UI
+- Responsive for mobile, tablet and desktop
+- Dark theme with blue and purple gradients
+- Smooth animations
+- Hero section
+- Search bar
+- AI tool cards
+- Contact form
+- Login and Signup pages
+- Sticky navbar
+- Footer
+- SEO optimized
+- Clean code with comments
+- Ready to deploy on GitHub and Netlify
